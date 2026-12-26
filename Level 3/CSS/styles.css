@@ -48,6 +48,7 @@ button:hover {
     background-color: #8924cc;
 }
 
+/* Operator keys (+, -, x, /) are colour-coded apart from digit keys. */
 .operator {
     color: #231e7f;
     background-color: #f7931e;
