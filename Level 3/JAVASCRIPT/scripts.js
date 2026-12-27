@@ -11,6 +11,8 @@ function clearDisplay() {
     display.value = '';
 }
 
+// Append an operator only when there is input and it is not already
+// the last character, so expressions like "5++3" cannot be entered.
 function operate(operator) {
     if (currentInput !== '' && currentInput.slice(-1) !== operator) {
         appendToDisplay(operator);
