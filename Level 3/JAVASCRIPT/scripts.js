@@ -6,6 +6,7 @@ function appendToDisplay(value) {
     display.value = currentInput;
 }
 
+// Reset both the stored expression and the visible display.
 function clearDisplay() {
     currentInput = '';
     display.value = '';
