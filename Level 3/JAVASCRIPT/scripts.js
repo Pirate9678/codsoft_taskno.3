@@ -1,6 +1,7 @@
 let display = document.getElementById('display');
 let currentInput = '';
 
+// Append a digit or symbol to the expression and show it.
 function appendToDisplay(value) {
     currentInput += value;
     display.value = currentInput;
