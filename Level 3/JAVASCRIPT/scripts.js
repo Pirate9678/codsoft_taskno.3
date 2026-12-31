@@ -21,6 +21,8 @@ function operate(operator) {
     }
 }
 
+// Evaluate the current expression; on a syntax error show 'Error'
+// and clear the stored input so the next entry starts fresh.
 function calculateResult() {
     try {
         let result = eval(currentInput);
