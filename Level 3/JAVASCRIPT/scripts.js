@@ -1,3 +1,5 @@
+// `display` is the read-out element; `currentInput` holds the
+// expression being typed, which the display mirrors.
 let display = document.getElementById('display');
 let currentInput = '';
 
