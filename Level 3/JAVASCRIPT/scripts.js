@@ -1,3 +1,6 @@
+// Simple calculator: button handlers below build up an expression
+// string and evaluate it when '=' is pressed.
+//
 // `display` is the read-out element; `currentInput` holds the
 // expression being typed, which the display mirrors.
 let display = document.getElementById('display');
